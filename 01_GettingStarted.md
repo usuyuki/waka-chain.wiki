@@ -21,7 +21,7 @@ use Usuyuki/WakaChain/GenerateRandomWakaChain;
 $waka = new GenerateRandomWakaChain();
 echo $waka->FromOgura100()->generateInJaCC('-');
 //日本語の小倉百人一首をランダムに1つ選んで57577の順に区切りを-でつける
-//出力例：あしびきの-山鳥の尾の-しだり尾の-長々し夜を-独りかも寝む
+//出力例：足引きの-山鳥の尾の-しだり尾の-ながながし夜を-ひとりかもねむ
 
 echo $waka->FromOgura100()->generatedInJaKana('_');
 //日本語ひらがなの小倉百人一首をランダムに1つ選んで57577の順に区切りを_でつける
