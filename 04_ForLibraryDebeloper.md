@@ -1,10 +1,10 @@
-# usage
+# Usage
 ```
 composer i
 ```
 
 
-# test
+# Test
 PHPUnit
 ```
 ./vendor/bin/phpunit tests
