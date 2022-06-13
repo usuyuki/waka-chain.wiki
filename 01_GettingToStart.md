@@ -1,4 +1,8 @@
-# install
+# Warning
+
+一時パスワードの生成を想定していますが、一般的なパスワードと比べ極めて脆弱ですので、利用の際はご注意ください。
+
+# Install
 
 PHP 8.1以上が必要です。
 
@@ -6,7 +10,7 @@ PHP 8.1以上が必要です。
 composer require usuyuki/waka-chain
 ```
 
-# start
+# Start
 
 ```php
 use Usuyuki/WakaChain/GenerateRandomWakaChain;
