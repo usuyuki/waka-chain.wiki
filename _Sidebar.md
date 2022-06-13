@@ -1,0 +1,1 @@
+[Getting to start](https://github.com/Usuyuki/waka-chain/wiki/01_GettingToStart)
