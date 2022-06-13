@@ -17,15 +17,14 @@ use Usuyuki/WakaChain/GenerateRandomWakaChain;
 ```
 
 ```php
-class Hoge
-{
-    public function hoge()
-    {
-        $waka = new GenerateRandomWakaChain();
-        echo $waka->FromOgura100()->generateInJaCC('-');
-        //日本語の小倉百人一首をランダムに1つ選んで57577の順に区切りを-でつける
-        echo $waka->FromOgura100()->generatedInJaKana('_');
-        //日本語ひらがなの小倉百人一首をランダムに1つ選んで57577の順に区切りを_でつける
-    }
-}
+
+$waka = new GenerateRandomWakaChain();
+echo $waka->FromOgura100()->generateInJaCC('-');
+//日本語の小倉百人一首をランダムに1つ選んで57577の順に区切りを-でつける
+//出力例：あしびきの-やまどりのおの-しだりおの-ながながしよを-ひとりかもねん
+
+echo $waka->FromOgura100()->generatedInJaKana('_');
+//日本語ひらがなの小倉百人一首をランダムに1つ選んで57577の順に区切りを_でつける
+//出力例：あしびきの-やまどりのおの-しだりおの-ながながしよを-ひとりかもねん
+
 ```
