@@ -1,4 +1,4 @@
-[Getting to start](https://github.com/Usuyuki/waka-chain/wiki/01_GettingToStart)
+[Getting started](https://github.com/Usuyuki/waka-chain/wiki/01_GettingStarted)
 
 [Examples](https://github.com/Usuyuki/waka-chain/wiki/02_Examples)
 
