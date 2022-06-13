@@ -7,9 +7,9 @@
 日本語(漢字あり)、日本語(ひらがな)、日本語(ローマ字：予定)に対応しています。
 
 
-# Getting to start
+# Getting started
 
-[Getting to start](https://github.com/Usuyuki/waka-chain/wiki/01_GettingToStart)
+[Getting started](https://github.com/Usuyuki/waka-chain/wiki/01_GettingStarted)
 
 # examples
 
