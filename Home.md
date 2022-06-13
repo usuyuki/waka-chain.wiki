@@ -18,3 +18,5 @@
 # document
 
 [document](https://github.com/Usuyuki/waka-chain/wiki/03_Documents)
+
+[packagist](https://packagist.org/packages/usuyuki/waka-chain)
