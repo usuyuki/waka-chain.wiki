@@ -1,6 +1,6 @@
 [Getting started](https://github.com/Usuyuki/waka-chain/wiki/01_GettingStarted)
 
-[Examples](https://github.com/Usuyuki/waka-chain/wiki/02_Examples)
+[Examples](https://github.com/Usuyuki/waka-chain/tree/main/examples)
 
 [Document](https://github.com/Usuyuki/waka-chain/wiki/03_Documents)
 
