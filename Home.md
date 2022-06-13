@@ -13,7 +13,7 @@
 
 # examples
 
-[examples](https://github.com/Usuyuki/waka-chain/wiki/02_Examples)
+[examples](https://github.com/Usuyuki/waka-chain/tree/main/examples)
 
 # document
 
