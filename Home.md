@@ -13,8 +13,8 @@
 
 # examples
 
-[examples]()
+[examples](https://github.com/Usuyuki/waka-chain/wiki/02_Examples)
 
 # document
 
-[document]()
+[document](https://github.com/Usuyuki/waka-chain/wiki/03_Documents)
